@@ -59,12 +59,12 @@ button{font:inherit;color:inherit}
 .cnav a.active{color:var(--ink);background:var(--gold-soft)}
 
 /* hero */
-.hero{position:relative;color:#f6ecd8;overflow:hidden;background:#17121c;isolation:isolate}
-.scene{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero{--sceneh:clamp(300px,36vw,420px);position:relative;color:#f6ecd8;overflow:hidden;background:#17121c;isolation:isolate}
+.scene{position:absolute;left:0;right:0;bottom:0;width:100%;height:var(--sceneh);z-index:-1;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 18%);mask-image:linear-gradient(to bottom,transparent,#000 18%)}
 .shim{animation:shim 7s ease-in-out infinite alternate;transform-origin:800px 490px}
 @keyframes shim{0%{opacity:.75;transform:scaleX(.92)}100%{opacity:1;transform:scaleX(1.06)}}
 @media (prefers-reduced-motion:reduce){.shim{animation:none}html{scroll-behavior:auto}}
-.heroin{max-width:720px;margin:0 auto;padding:30px 22px 150px}
+.heroin{max-width:720px;margin:0 auto;padding:30px 22px var(--sceneh)}
 .logo{width:92px;height:auto;border-radius:18px;background:#fbf4e4;padding:6px;box-shadow:0 6px 24px rgba(0,0,0,.35)}
 .kicker{margin:22px 0 4px;font-size:12px;letter-spacing:.2em;color:#e9cf93;font-weight:600}
 .hero h1{margin:0;font-family:var(--serif);font-size:46px;line-height:1.15;font-weight:700;letter-spacing:.02em}
@@ -336,7 +336,7 @@ html:lang(ko) .fs{display:none}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:50}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 @media (min-width:640px){
-  .heroin{padding:44px 28px 160px}
+  .heroin{padding:44px 28px var(--sceneh)}
   .hero h1{font-size:56px}
   .qgrid{grid-template-columns:repeat(6,1fr)}
   .slide{flex-basis:62%}
@@ -461,7 +461,7 @@ html[data-theme="dark"] .toiwarn b,html[data-theme="dark"] .toiwarn .twfee{color
 </header>
 
 <section class="hero" id="top">
-  <svg class="scene" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <svg class="scene" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
 <defs>
  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17121c"/><stop offset=".6" stop-color="#2c2129"/><stop offset="1" stop-color="#3d2d2b"/></linearGradient>
  <radialGradient id="glow"><stop offset="0" stop-color="#f6e3b4" stop-opacity=".55"/><stop offset=".35" stop-color="#e8c47e" stop-opacity=".16"/><stop offset="1" stop-color="#e8c47e" stop-opacity="0"/></radialGradient>
