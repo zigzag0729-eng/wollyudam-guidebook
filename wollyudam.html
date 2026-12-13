@@ -138,7 +138,7 @@ html:not(:lang(ko)) .btn.gmap{order:-1}
 .seg button.on{background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
 .rpanel[hidden]{display:none}
 .rdets{margin-bottom:12px}.rdets .dbody{padding-top:12px}.rdets .route{counter-reset:rs;margin-top:14px}.rdets .rn:not(.end) b::before{counter-increment:rs;content:counter(rs);display:inline-grid;place-items:center;width:19px;height:19px;border-radius:50%;background:var(--gold);color:#fff;font-size:11.5px;font-weight:800;margin-right:6px;vertical-align:1px}
-.rmap{position:relative;height:clamp(230px,62vw,330px);border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--paper);font:inherit}.rmap[hidden],.rmapnote[hidden]{display:none}.rmapnote{margin:6px 0 0}
+.rmap{position:relative;height:clamp(230px,62vw,330px);border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--paper);font:inherit}.rmap[hidden],.rmapnote[hidden]{display:none}.apmap{margin-top:12px}.rmapnote{margin:6px 0 0}
 .lpin.rp{cursor:default;width:26px!important;height:26px!important;margin:-13px 0 0 -13px!important;font-size:13px;pointer-events:none}.lpin.rp.s{background:#b38428;border-color:#b38428;color:#fff}
 :root[data-theme="dark"] .rmap .leaflet-tile-pane{filter:brightness(.78) saturate(.85)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .rmap .leaflet-tile-pane{filter:brightness(.78) saturate(.85)}}
@@ -991,6 +991,8 @@ html[data-theme="dark"] .toiwarn b,html[data-theme="dark"] .toiwarn .twfee{color
       <div class="dbody"><div class="card">
       <b class="aph"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14M8 18v2.5M16 18v2.5"/><circle cx="8.5" cy="14.5" r=".9" fill="currentColor"/><circle cx="15.5" cy="14.5" r=".9" fill="currentColor"/></svg><span data-t="ap_bus_t"></span></b>
       <span class="walkpill"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4.5" r="1.8"/><path d="M10 21l2-6 3 3v3M9.5 11l2.5-3.5 3 2.5 2.5 1M12 7.5l-1.5 5"/></svg><span data-t="ap_bus_walk"></span></span>
+      <div class="rmap apmap" data-rmap="ap" hidden></div>
+      <p class="foot rmapnote" data-t="rmap_note" hidden></p>
       <ol class="apsteps"><li data-t="ap_bus_s1"></li><li data-t="ap_bus_s2"></li><li data-t="ap_bus_s3"></li></ol>
       <p class="note" style="margin:6px 0 0" data-t="ap_bus_time"></p>
       <p class="note" style="margin:6px 0 0" data-t="ap_bus_pay"></p>
@@ -1256,7 +1258,9 @@ html[data-theme="dark"] .toiwarn b,html[data-theme="dark"] .toiwarn .twfee{color
   // route maps inside the 오시는 길 panels (Leaflet + OSM, built when a panel opens)
   // points: start, then each step landmark in order (Google Places coordinates, checked 2026-12-13)
   var RT={sub:[[37.571151,127.001664],[37.5711418,127.0003641],[37.5732012,126.9987202],[37.5731303,126.9973853],[37.5741652,126.9973228]],
-          bus:[[37.575711,126.996793],[37.57572,126.9973],[37.5741652,126.9973228]]};
+          bus:[[37.575711,126.996793],[37.57572,126.9973],[37.5741652,126.9973228]],
+          ap:[[37.5741652,126.9973228],[37.57572,126.9973],[37.579253,126.996629]]};
+  var RTOUT={ap:1}; // leaving: the line starts at 월류담 and the last pin (the bus stop) is highlighted
   function rmapMake(box){
     var pts=RT[box.getAttribute('data-rmap')]; if(!pts||!window.L) return;
     box.hidden=false; box._m=1;
@@ -1264,16 +1268,16 @@ html[data-theme="dark"] .toiwarn b,html[data-theme="dark"] .toiwarn .twfee{color
     var m=L.map(box,{scrollWheelZoom:false,dragging:!L.Browser.mobile,tap:true});
     var tl=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(m);
     tl.once('tileload',function(){ ok=true; if(note) note.hidden=false; });
-    var line=pts.concat([[HOME.lat,HOME.lng]]);
+    var out=RTOUT[box.getAttribute('data-rmap')], line=out?[[HOME.lat,HOME.lng]].concat(pts):pts.concat([[HOME.lat,HOME.lng]]);
     var gold=getComputedStyle(document.documentElement).getPropertyValue('--gold').trim()||'#b38428';
     L.polyline(line,{color:'#fff',weight:7,opacity:.9,interactive:false}).addTo(m);
     L.polyline(line,{color:gold,weight:4,dashArray:'2 8',lineCap:'round',interactive:false}).addTo(m);
-    pts.forEach(function(q,i){ L.marker(q,{interactive:false,keyboard:false,icon:L.divIcon({className:'lpin rp'+(i===0?' s':''),html:String(i+1),iconSize:null})}).addTo(m); });
+    pts.forEach(function(q,i){ L.marker(q,{interactive:false,keyboard:false,icon:L.divIcon({className:'lpin rp'+((out?i===pts.length-1:i===0)?' s':''),html:String(i+1),iconSize:null})}).addTo(m); });
     L.marker([HOME.lat,HOME.lng],{interactive:false,keyboard:false,zIndexOffset:1000,icon:L.divIcon({className:'lhome',iconSize:null,html:'<i><svg viewBox="-16 -16 32 32"><path d="M8 -14 A15 15 0 1 1 -14 6 A12 12 0 0 0 8 -14 Z"/></svg></i><b>'+HOME.name+'</b>'})}).addTo(m);
     m.fitBounds(line,{padding:[34,34],maxZoom:17});
     setTimeout(function(){ if(!ok){ try{ m.remove(); }catch(e){} box.hidden=true; if(note) note.hidden=true; } },9000);
   }
-  document.querySelectorAll('.rdets details').forEach(function(d){
+  document.querySelectorAll('.rdets details, #dev-airport').forEach(function(d){
     d.addEventListener('toggle',function(){
       if(!d.open) return; var box=d.querySelector('.rmap'); if(!box||box._m) return;
       var n=0; (function go(){ if(box._m) return; if(window.L){ try{ rmapMake(box); }catch(e){ box.hidden=true; } } else if(++n<35) setTimeout(go,300); })();
