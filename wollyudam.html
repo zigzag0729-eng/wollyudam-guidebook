@@ -359,7 +359,11 @@ html:lang(ko) .fs{display:none}
   .trgrid{grid-template-columns:1fr 1fr 1fr}
 }
 @media (max-width:380px){
-  .rooms,.rules,.trgrid{grid-template-columns:1fr}
+  .rules,.trgrid{grid-template-columns:1fr}
+  .rooms{gap:8px}
+  .room{padding:12px;min-width:0;overflow-wrap:anywhere}
+  .room .rsign{width:80px}
+  .room b{font-size:16px}
   .hero h1{font-size:40px}
   .poster,.trash{grid-template-columns:96px 1fr}
 }
