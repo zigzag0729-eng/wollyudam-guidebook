@@ -1,7 +1,40 @@
 window.WOLLYUDAM_EVENTS = {
- "week": "2026-12-21 ~ 2026-12-27",
- "updated": "2026-12-21",
+ "week": "2026-12-28 ~ 2027-01-03",
+ "updated": "2026-12-28",
  "items": [
+  {
+   "title": {
+    "ko": "제야의 종 타종행사",
+    "en": "New Year's Eve Bell Ringing",
+    "ja": "除夜の鐘 打鐘行事",
+    "zh": "除夕撞钟仪式"
+   },
+   "date": {
+    "ko": "12월 31일 (목) 23:15 ~ 1월 1일 00:25",
+    "en": "Thu, Dec 31, 23:15 – Jan 1, 00:25",
+    "ja": "12月31日（木）23:15〜1月1日0:25",
+    "zh": "12月31日（周四）23:15–1月1日00:25"
+   },
+   "place": {
+    "ko": "보신각 일대 (종각역 4번 출구)",
+    "en": "Around Bosingak Pavilion (Jonggak Stn, Exit 4)",
+    "ja": "普信閣一帯（鐘閣駅4番出口）",
+    "zh": "普信阁一带（钟阁站4号出口）"
+   },
+   "desc": {
+    "ko": "새해 카운트다운과 함께 보신각 종을 33번 울리는 서울의 대표 새해맞이 행사예요.",
+    "en": "Seoul's signature New Year event: a countdown and 33 strikes of the Bosingak bell.",
+    "ja": "カウントダウンとともに普信閣の鐘を33回鳴らす、ソウルを代表する新年行事です。",
+    "zh": "首尔代表性的跨年活动，倒计时后敲响普信阁大钟33下。"
+   },
+   "price": {
+    "ko": "무료",
+    "en": "Free",
+    "ja": "無料",
+    "zh": "免费"
+   },
+   "url": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160382&menuNo=200010"
+  },
   {
    "title": {
     "ko": "서울빛초롱축제",
@@ -37,49 +70,16 @@ window.WOLLYUDAM_EVENTS = {
   },
   {
    "title": {
-    "ko": "광화문 마켓",
-    "en": "Gwanghwamun Market",
-    "ja": "光化門マーケット",
-    "zh": "光化门市集"
-   },
-   "date": {
-    "ko": "12월 11일 ~ 1월 10일 · 일~목 17:30~22:00, 금·토 17:30~22:30",
-    "en": "Dec 11 – Jan 10 · Sun–Thu 17:30–22:00, Fri–Sat 17:30–22:30",
-    "ja": "12月11日〜1月10日・日〜木17:30〜22:00、金・土17:30〜22:30",
-    "zh": "12月11日–1月10日 · 周日至周四17:30–22:00，周五、周六17:30–22:30"
-   },
-   "place": {
-    "ko": "광화문광장 남측·세종로공원 (광화문역 5호선 9번 출구)",
-    "en": "South Gwanghwamun Square and Sejongno Park (Gwanghwamun Stn, Line 5, Exit 9)",
-    "ja": "光化門広場南側・世宗路公園（光化門駅5号線9番出口）",
-    "zh": "光化门广场南侧·世宗路公园（光化门站5号线9号出口）"
-   },
-   "desc": {
-    "ko": "유럽식 크리스마스 마켓처럼 꾸민 겨울 장터예요. 먹거리와 소품 가게가 모여 있어요.",
-    "en": "A winter market styled like a European Christmas market, with food stalls and small shops.",
-    "ja": "ヨーロッパのクリスマスマーケット風の冬の市場です。屋台や雑貨のお店が集まっています。",
-    "zh": "仿欧洲圣诞市集的冬季市集，汇集美食摊位与小物店铺。"
-   },
-   "price": {
-    "ko": "입장 무료",
-    "en": "Free entry",
-    "ja": "入場無料",
-    "zh": "免费入场"
-   },
-   "url": "https://www.stolantern.com/itc/market/about?menuId=8"
-  },
-  {
-   "title": {
     "ko": "서울라이트 광화문",
     "en": "Seoul Light Gwanghwamun",
     "ja": "ソウルライト光化門",
     "zh": "首尔之光·光化门"
    },
    "date": {
-    "ko": "12월 11일 ~ 1월 10일 · 매일 18:00~23:00",
-    "en": "Dec 11 – Jan 10 · daily 18:00–23:00",
-    "ja": "12月11日〜1月10日・毎日18:00〜23:00",
-    "zh": "12月11日–1月10日 · 每天18:00–23:00"
+    "ko": "1월 10일까지 · 매일 18:00~23:00 (미디어파사드는 1월 3일까지, 31일 22:00부터 새해 카운트다운)",
+    "en": "Until Jan 10 · daily 18:00–23:00 (media façade until Jan 3; New Year countdown from 22:00 on Dec 31)",
+    "ja": "1月10日まで・毎日18:00〜23:00（メディアファサードは1月3日まで、31日22:00から新年カウントダウン）",
+    "zh": "至1月10日 · 每天18:00–23:00（媒体立面至1月3日，31日22:00起跨年倒计时）"
    },
    "place": {
     "ko": "광화문광장 일대",
@@ -103,16 +103,49 @@ window.WOLLYUDAM_EVENTS = {
   },
   {
    "title": {
+    "ko": "광화문 마켓",
+    "en": "Gwanghwamun Market",
+    "ja": "光化門マーケット",
+    "zh": "光化门市集"
+   },
+   "date": {
+    "ko": "1월 10일까지 · 일~목 17:30~22:00, 금·토 17:30~22:30 (31일은 다음날 00:30까지)",
+    "en": "Until Jan 10 · Sun–Thu 17:30–22:00, Fri–Sat 17:30–22:30 (Dec 31 until 00:30)",
+    "ja": "1月10日まで・日〜木17:30〜22:00、金・土17:30〜22:30（31日は翌0:30まで）",
+    "zh": "至1月10日 · 周日至周四17:30–22:00，周五、周六17:30–22:30（31日至次日00:30）"
+   },
+   "place": {
+    "ko": "광화문광장 남측·세종로공원 (광화문역 5호선 9번 출구)",
+    "en": "South Gwanghwamun Square and Sejongno Park (Gwanghwamun Stn, Line 5, Exit 9)",
+    "ja": "光化門広場南側・世宗路公園（光化門駅5号線9番出口）",
+    "zh": "光化门广场南侧·世宗路公园（光化门站5号线9号出口）"
+   },
+   "desc": {
+    "ko": "유럽식 크리스마스 마켓처럼 꾸민 겨울 장터예요. 먹거리와 소품 가게가 모여 있어요.",
+    "en": "A winter market styled like a European Christmas market, with food stalls and small shops.",
+    "ja": "ヨーロッパのクリスマスマーケット風の冬の市場です。屋台や雑貨のお店が集まっています。",
+    "zh": "仿欧洲圣诞市集的冬季市集，汇集美食摊位与小物店铺。"
+   },
+   "price": {
+    "ko": "요금은 공식 사이트에서 확인해 주세요",
+    "en": "Check the official site for prices",
+    "ja": "料金は公式サイトでご確認ください",
+    "zh": "费用请查看官网"
+   },
+   "url": "https://www.stolantern.com/itc/market/about?menuId=8"
+  },
+  {
+   "title": {
     "ko": "서울광장 스케이트장",
     "en": "Seoul Plaza Ice Rink",
     "ja": "ソウル広場スケートリンク",
     "zh": "首尔广场滑冰场"
    },
    "date": {
-    "ko": "2월 9일까지 · 일~목 10:00~21:30, 금·토 10:00~다음날 00:30 (24일은 다음날 01:00까지)",
-    "en": "Until Feb 9 · Sun–Thu 10:00–21:30, Fri–Sat 10:00–00:30 (Dec 24 until 01:00)",
-    "ja": "2月9日まで・日〜木10:00〜21:30、金・土10:00〜翌0:30（24日は翌1:00まで）",
-    "zh": "至2月9日 · 周日至周四10:00–21:30，周五、周六10:00–次日00:30（24日至次日01:00）"
+    "ko": "2월 9일까지 · 일~목 10:00~21:30, 금·토 10:00~다음날 00:30 (31일은 다음날 01:00까지)",
+    "en": "Until Feb 9 · Sun–Thu 10:00–21:30, Fri–Sat 10:00–00:30 (Dec 31 until 01:00)",
+    "ja": "2月9日まで・日〜木10:00〜21:30、金・土10:00〜翌0:30（31日は翌1:00まで）",
+    "zh": "至2月9日 · 周日至周四10:00–21:30，周五、周六10:00–次日00:30（31日至次日01:00）"
    },
    "place": {
     "ko": "서울광장 (시청역 5번 출구)",
@@ -132,7 +165,7 @@ window.WOLLYUDAM_EVENTS = {
     "ja": "1時間1,000ウォン",
     "zh": "每小时1,000韩元"
    },
-   "url": "https://mediahub.seoul.go.kr/archives/2020215"
+   "url": "https://news.seoul.go.kr/culture/archives/535603"
   },
   {
    "title": {
@@ -142,10 +175,10 @@ window.WOLLYUDAM_EVENTS = {
     "zh": "首尔之光·DDP"
    },
    "date": {
-    "ko": "1월 31일까지 · 18:00~22:00 (금·토와 24·25일은 23:00까지)",
-    "en": "Until Jan 31 · 18:00–22:00 (Fri–Sat and Dec 24–25 until 23:00)",
-    "ja": "1月31日まで・18:00〜22:00（金・土と24・25日は23:00まで）",
-    "zh": "至1月31日 · 18:00–22:00（周五、周六及24、25日至23:00）"
+    "ko": "1월 31일까지 · 18:00~22:00 (1월 1·2일은 23:00까지, 31일 카운트다운과 불꽃놀이, 1월 1일부터 365라이트쇼)",
+    "en": "Until Jan 31 · 18:00–22:00 (Jan 1–2 until 23:00; countdown and fireworks on Dec 31; 365 Light Show from Jan 1)",
+    "ja": "1月31日まで・18:00〜22:00（1月1・2日は23:00まで、31日はカウントダウンと花火、1月1日から365ライトショー）",
+    "zh": "至1月31日 · 18:00–22:00（1月1、2日至23:00；31日倒计时与烟火；1月1日起365灯光秀）"
    },
    "place": {
     "ko": "동대문디자인플라자 (DDP)",
@@ -169,28 +202,28 @@ window.WOLLYUDAM_EVENTS = {
   },
   {
    "title": {
-    "ko": "K-댄스 퍼포먼스 경연대회 결선",
-    "en": "K-Dance Performance Contest final",
-    "ja": "K-ダンスパフォーマンス大会 決勝",
-    "zh": "K-舞蹈表演大赛 总决赛"
+    "ko": "서울콘 (SEOULCon)",
+    "en": "SEOULCon",
+    "ja": "ソウルコン（SEOULCon）",
+    "zh": "首尔Con（SEOULCon）"
    },
    "date": {
-    "ko": "12월 25일 (금) 14:00~15:30",
-    "en": "Fri, Dec 25 · 14:00–15:30",
-    "ja": "12月25日（金）14:00〜15:30",
-    "zh": "12月25日（周五）14:00–15:30"
+    "ko": "12월 29일 ~ 1월 1일 (시간은 서울콘 누리집에서 확인)",
+    "en": "Dec 29 – Jan 1 (see the SEOULCon site for times)",
+    "ja": "12月29日〜1月1日（時間はソウルコン公式サイトでご確認ください）",
+    "zh": "12月29日–1月1日（时间请查看首尔Con官网）"
    },
    "place": {
-    "ko": "광화문광장",
-    "en": "Gwanghwamun Square",
-    "ja": "光化門広場",
-    "zh": "光化门广场"
+    "ko": "동대문디자인플라자 (DDP) 일대",
+    "en": "Around Dongdaemun Design Plaza (DDP)",
+    "ja": "東大門デザインプラザ（DDP）一帯",
+    "zh": "东大门设计广场（DDP）一带"
    },
    "desc": {
-    "ko": "크리스마스 낮에 광화문광장에서 K-댄스 경연 결선 무대를 볼 수 있어요.",
-    "en": "Watch the K-dance contest final on Gwanghwamun Square on Christmas afternoon.",
-    "ja": "クリスマスの昼に光化門広場でK-ダンス大会の決勝を観覧できます。",
-    "zh": "圣诞节下午可在光化门广场观看K-舞蹈大赛总决赛。"
+    "ko": "연말에 DDP에서 열리는 서울윈터페스티벌 행사예요.",
+    "en": "A Seoul Winter Festival year-end event held at DDP.",
+    "ja": "年末にDDPで開かれるソウルウィンターフェスティバルのイベントです。",
+    "zh": "年末在DDP举办的首尔冬季庆典活动。"
    },
    "price": {
     "ko": "요금은 공식 사이트에서 확인해 주세요",
@@ -202,55 +235,22 @@ window.WOLLYUDAM_EVENTS = {
   },
   {
    "title": {
-    "ko": "로맨틱 한강 크리스마스마켓",
-    "en": "Romantic Hangang Christmas Market",
-    "ja": "ロマンチック漢江クリスマスマーケット",
-    "zh": "浪漫汉江圣诞市集"
+    "ko": "서울시청 하늘전망대",
+    "en": "Seoul City Hall Sky Observatory",
+    "ja": "ソウル市庁 スカイ展望台",
+    "zh": "首尔市厅天空观景台"
    },
    "date": {
-    "ko": "12월 24일 ~ 27일 · 오후 ~ 21:00",
-    "en": "Dec 24 – 27 · afternoon to 21:00",
-    "ja": "12月24日〜27日・午後〜21:00",
-    "zh": "12月24日–27日 · 下午至21:00"
+    "ko": "12월 28~30일 07:30~21:00 · 31일 07:30~24:00 · 1월 1·2일 09:00~22:00 · 1월 3일 10:00~21:00",
+    "en": "Dec 28–30 07:30–21:00 · Dec 31 07:30–24:00 · Jan 1–2 09:00–22:00 · Jan 3 10:00–21:00",
+    "ja": "12月28〜30日7:30〜21:00・31日7:30〜24:00・1月1・2日9:00〜22:00・1月3日10:00〜21:00",
+    "zh": "12月28–30日07:30–21:00 · 31日07:30–24:00 · 1月1、2日09:00–22:00 · 1月3日10:00–21:00"
    },
    "place": {
-    "ko": "뚝섬한강공원 (청담대교 아래)",
-    "en": "Ttukseom Hangang Park (under Cheongdam Bridge)",
-    "ja": "トゥクソム漢江公園（清潭大橋の下）",
-    "zh": "纛岛汉江公园（清潭大桥下）"
-   },
-   "desc": {
-    "ko": "한강 공원에서 푸드트럭, 버스킹, 사진 명소를 즐기는 크리스마스 장터예요.",
-    "en": "A Christmas market by the Han River with food trucks, street music and photo spots.",
-    "ja": "漢江公園でフードトラックや路上ライブ、写真スポットを楽しめるクリスマスマーケットです。",
-    "zh": "在汉江公园享受餐车、街头表演和拍照景点的圣诞市集。"
-   },
-   "price": {
-    "ko": "요금은 공식 사이트에서 확인해 주세요",
-    "en": "Check the official site for prices",
-    "ja": "料金は公式サイトでご確認ください",
-    "zh": "费用请查看官网"
-   },
-   "url": "https://news.seoul.go.kr/culture/archives/535603"
-  },
-  {
-   "title": {
-    "ko": "서울시청 하늘전망대·서울갤러리 연장 운영",
-    "en": "Seoul City Hall Sky Observatory and Seoul Gallery, late hours",
-    "ja": "ソウル市庁 スカイ展望台・ソウルギャラリー 延長営業",
-    "zh": "首尔市厅天空观景台·首尔画廊 延长开放"
-   },
-   "date": {
-    "ko": "2월 9일까지 · 전망대 월~목 07:30~21:00, 금·토 09:00~22:00, 일 10:00~21:00 (24일 자정까지, 25일 22:00까지)",
-    "en": "Until Feb 9 · observatory Mon–Thu 07:30–21:00, Fri–Sat 09:00–22:00, Sun 10:00–21:00 (Dec 24 until midnight, Dec 25 until 22:00)",
-    "ja": "2月9日まで・展望台 月〜木07:30〜21:00、金・土09:00〜22:00、日10:00〜21:00（24日は深夜0時まで、25日は22:00まで）",
-    "zh": "至2月9日 · 观景台 周一至周四07:30–21:00，周五、周六09:00–22:00，周日10:00–21:00（24日至午夜，25日至22:00）"
-   },
-   "place": {
-    "ko": "서울시청 8~9층 (전망대), 지하 1~2층 (서울갤러리)",
-    "en": "Seoul City Hall, 8–9F (observatory) and B1–B2 (gallery)",
-    "ja": "ソウル市庁 8〜9階（展望台）、地下1〜2階（ギャラリー）",
-    "zh": "首尔市厅8–9层（观景台）、地下1–2层（画廊）"
+    "ko": "서울시청 본관 8~9층",
+    "en": "Seoul City Hall main building, 8–9F",
+    "ja": "ソウル市庁本館8〜9階",
+    "zh": "首尔市厅本馆8–9层"
    },
    "desc": {
     "ko": "서울광장과 덕수궁을 내려다보는 전망대예요. 종로5가역에서 1호선으로 시청역까지 3정거장이에요.",
